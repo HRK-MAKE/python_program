@@ -1,0 +1,1 @@
+#Write a method to check if two strings are anagrams. For example, `listen` and `silent`.
